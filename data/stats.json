@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-12-20T22:21:21+01:00",
+  "generated_ts": 1797801681,
+  "source": {
+    "name": "WoTStars",
+    "url": "https://www.wotstars.com"
+  },
+  "clan": "BOING",
+  "session": {
+    "date": "2026-12-20",
+    "starts_at": "2026-12-20T05:00:00+01:00",
+    "cutoff_local": "05:00"
+  },
+  "players": {
+    "walter": {
+      "name": "wALTERwEGO",
+      "platform": "xbox",
+      "platform_label": "Xbox",
+      "account_id": 6062761,
+      "since": "2015-07-06",
+      "clan": "BOING",
+      "profile_url": "https://www.wotstars.com/xbox/6062761",
+      "lifetime": {
+        "battles": 38766,
+        "wins": 20568,
+        "wn8": 2361,
+        "winrate": 53.06,
+        "dpb": 1489.7,
+        "dapb": 1899.1,
+        "kpb": 1.101,
+        "kdr": 1.691,
+        "survival": 34.88,
+        "spb": 1.21,
+        "dcpb": 1.2
+      },
+      "p30": {
+        "battles": 175,
+        "wins": 94,
+        "wn8": 2173,
+        "winrate": 53.71,
+        "dpb": 1927.8,
+        "dapb": 2320.4,
+        "kpb": 1.434,
+        "kdr": 2.145,
+        "survival": 33.14,
+        "spb": 0.84,
+        "dcpb": 1.21,
+        "from": "2026-11-20",
+        "to": "2026-12-20"
+      },
+      "last_session": {
+        "battles": 17,
+        "wins": 7,
+        "wn8": 2451,
+        "winrate": 41.18,
+        "dpb": 1479.1,
+        "dapb": 2056.8,
+        "kpb": 1.235,
+        "kdr": 1.909,
+        "survival": 35.29,
+        "spb": 0.71,
+        "dcpb": 2.29,
+        "date": "2026-12-20"
+      }
+    },
+    "holgi": {
+      "name": "holgi_blue",
+      "platform": "ps",
+      "platform_label": "PlayStation",
+      "account_id": 1077339650,
+      "since": "2016-12-10",
+      "clan": "BOING",
+      "profile_url": "https://www.wotstars.com/ps/1077339650",
+      "lifetime": {
+        "battles": 29148,
+        "wins": 14768,
+        "wn8": 1554,
+        "winrate": 50.67,
+        "dpb": 1192.1,
+        "dapb": 1519.4,
+        "kpb": 0.835,
+        "kdr": 1.203,
+        "survival": 30.59,
+        "spb": 0.9,
+        "dcpb": 0.74
+      },
+      "p30": {
+        "battles": 100,
+        "wins": 55,
+        "wn8": 2091,
+        "winrate": 55.0,
+        "dpb": 1836.5,
+        "dapb": 2322.4,
+        "kpb": 1.15,
+        "kdr": 1.917,
+        "survival": 40.0,
+        "spb": 0.89,
+        "dcpb": 2.08,
+        "from": "2026-11-20",
+        "to": "2026-12-20"
+      },
+      "last_session": {
+        "battles": 17,
+        "wins": 7,
+        "wn8": 1922,
+        "winrate": 41.18,
+        "dpb": 1554.4,
+        "dapb": 1970.6,
+        "kpb": 1.118,
+        "kdr": 1.727,
+        "survival": 35.29,
+        "spb": 0.76,
+        "dcpb": 3.76,
+        "date": "2026-12-20"
+      }
+    }
+  }
+}

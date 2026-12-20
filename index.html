@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WoT Clan Vergleich · BOING</title>
+<meta name="description" content="World of Tanks Clan-Vergleich: wALTERwEGO (Xbox) gegen holgi_blue (PlayStation). Lifetime, 30 Tage und letzte Session, jeden Sonntag frisch.">
+<meta name="theme-color" content="#14170e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23202317'/%3E%3Cpath d='M8 40h44l6-8-30-2z' fill='%239aa85c'/%3E%3Cpath d='M24 32l5-10h16l5 10z' fill='%23b3c070'/%3E%3Crect x='44' y='24' width='18' height='3' fill='%23b3c070'/%3E%3Crect x='8' y='40' width='46' height='9' rx='4.5' fill='%23464d32'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="hazard" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="brand">
+    <svg class="tank" viewBox="0 0 210 84" role="img" aria-label="Panzer-Silhouette">
+      <defs>
+        <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#9aa85c"/><stop offset="1" stop-color="#4d5534"/>
+        </linearGradient>
+        <linearGradient id="turret" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#b3c070"/><stop offset="1" stop-color="#5a6339"/>
+        </linearGradient>
+      </defs>
+      <rect x="10" y="56" width="186" height="24" rx="12" fill="#23261a" stroke="#5a6247" stroke-width="2"/>
+      <g fill="#3f4630" stroke="#20231a" stroke-width="1.5">
+        <circle cx="34" cy="68" r="8"/><circle cx="62" cy="68" r="8"/><circle cx="90" cy="68" r="8"/>
+        <circle cx="118" cy="68" r="8"/><circle cx="146" cy="68" r="8"/><circle cx="174" cy="68" r="8"/>
+      </g>
+      <g fill="#8a9463">
+        <circle cx="34" cy="68" r="2.6"/><circle cx="62" cy="68" r="2.6"/><circle cx="90" cy="68" r="2.6"/>
+        <circle cx="118" cy="68" r="2.6"/><circle cx="146" cy="68" r="2.6"/><circle cx="174" cy="68" r="2.6"/>
+      </g>
+      <path d="M20 56 L176 56 L196 44 L34 44 Z" fill="url(#hull)" stroke="#39402a" stroke-width="1.5"/>
+      <path d="M176 56 L196 44 L200 48 L180 60 Z" fill="#3f4730" opacity=".9"/>
+      <path d="M58 44 L70 22 L128 22 L142 44 Z" fill="url(#turret)" stroke="#39402a" stroke-width="1.5"/>
+      <rect x="78" y="16" width="30" height="7" rx="3" fill="#6b7447" stroke="#39402a"/>
+      <rect x="132" y="28" width="72" height="6" rx="2" fill="#98a35e" stroke="#39402a"/>
+      <rect x="196" y="26" width="10" height="10" rx="2" fill="#6b7447" stroke="#39402a"/>
+      <circle cx="74" cy="40" r="2" fill="#2c3120"/>
+      <circle cx="100" cy="30" r="2.4" fill="#2c3120"/>
+      <circle cx="130" cy="40" r="2" fill="#2c3120"/>
+      <path d="M22 50 L60 50" stroke="#39402a" stroke-width="1.5" opacity=".7"/>
+    </svg>
+    <div class="brand-text">
+      <p class="eyebrow">Clan [BOING] · Sonntagsvergleich</p>
+      <h1>WoT Clan Vergleich</h1>
+    </div>
+  </div>
+  <div class="stamp">
+    <span>Stand</span>
+    <strong id="stamp">…</strong>
+  </div>
+</header>
+
+<main>
+  <section class="duel" aria-label="Die Kontrahenten" id="duel">
+    <!-- Karten werden von app.js gefüllt -->
+  </section>
+
+  <nav class="tabs" role="tablist" aria-label="Zeitfenster">
+    <button role="tab" id="tab-lifetime" aria-controls="panel" aria-selected="true" data-tab="lifetime">Lifetime</button>
+    <button role="tab" id="tab-p30" aria-controls="panel" aria-selected="false" data-tab="p30">30 Tage</button>
+    <button role="tab" id="tab-last_session" aria-controls="panel" aria-selected="false" data-tab="last_session">Letzte Session</button>
+  </nav>
+
+  <section class="panel" id="panel" role="tabpanel" aria-labelledby="tab-lifetime">
+    <header class="panel-head">
+      <h2 id="panel-title">Lifetime</h2>
+      <p id="panel-sub"></p>
+    </header>
+    <div class="cmp" id="cmp"></div>
+  </section>
+
+  <section class="verdict" aria-label="Kurzbeurteilung">
+    <h2>Kurzbeurteilung</h2>
+    <div id="verdict"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Daten von <a href="https://www.wotstars.com" target="_blank" rel="noopener">WoTStars</a> · Profile: <a id="link-walter" target="_blank" rel="noopener">wALTERwEGO</a> · <a id="link-holgi" target="_blank" rel="noopener">holgi_blue</a></p>
+  <p class="fine">Jeden Sonntag gegen 15:45 Uhr neu gezogen. Momentaufnahme, keine Live-Werte.</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

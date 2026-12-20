@@ -1,0 +1,49 @@
+name: update-stats
+
+on:
+  schedule:
+    - cron: "45 14 * * 0"   # Winter, 14:45 UTC = 15:45 CET
+    - cron: "45 13 * * 0"   # Sommer, 13:45 UTC = 15:45 CEST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Berliner Stunde pruefen
+        id: gate
+        run: |
+          H=$(TZ=Europe/Berlin date +%H)
+          echo "Berliner Stunde: $H"
+          if [ "$H" = "15" ] || [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - if: steps.gate.outputs.skip == 'false'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - if: steps.gate.outputs.skip == 'false'
+        name: Daten holen
+        run: python3 scripts/fetch_stats.py
+
+      - if: steps.gate.outputs.skip == 'false'
+        name: Commiten wenn sich was geaendert hat
+        run: |
+          if git diff --quiet -- data/stats.json; then
+            echo "keine Aenderung"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/stats.json
+          git commit -m "data: stats $(date -u +%F)"
+          git push
